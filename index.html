@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcebf3">
+<title>A Birthday Letter for Syahrul ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--bg:#210f1b;--panel:#321827;--paper:#fff3f2;--ink:#56313d;--rose:#f0a7b8;--muted:#e7c8d2;--line:rgba(255,225,232,.18)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 18% 8%,#74334f 0,transparent 42%),radial-gradient(ellipse at 90% 80%,#51213b 0,transparent 40%),var(--bg);color:#fff1f5;font-family:"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:28px 16px}
+.screen{width:min(100%,520px);animation:fade .7s ease both}
+.hidden{display:none!important}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.68rem;color:#f2b7c8;text-align:center}
+h1,h2,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
+h1{font-size:clamp(2.7rem,10vw,4.6rem);line-height:.96;text-align:center;margin:20px 0 14px;letter-spacing:-.035em}
+h1 em{color:#ffc1d1;font-weight:400}
+.subtitle{text-align:center;color:#e8cbd5;font-size:.92rem;line-height:1.8;max-width:360px;margin:0 auto}
+.envelope-wrap{display:grid;place-items:center;margin:38px auto 25px}
+.envelope{position:relative;width:min(78vw,290px);height:190px;border:1px solid rgba(226,180,190,.45);border-radius:4px;background:linear-gradient(145deg,#3c2935,#29232f 70%);box-shadow:0 24px 65px #0007;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.envelope:hover{transform:translateY(-5px);box-shadow:0 30px 70px #0009}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,#b77e8d55 50%,transparent 50.7%),linear-gradient(-32deg,transparent 49.5%,#b77e8d55 50%,transparent 50.7%)}
+.flap{position:absolute;left:0;right:0;top:0;height:105px;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(140deg,#8b4662,#62334b);border-bottom:1px solid #e99caf66;transform-origin:top;transition:transform .8s;z-index:2}
+.seal{position:absolute;z-index:3;left:50%;top:54%;transform:translate(-50%,-50%);width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#d97898;color:#fff0f3;box-shadow:0 3px 12px #0005;font-size:1.1rem}
+.env-label{position:absolute;bottom:19px;width:100%;text-align:center;letter-spacing:.16em;font-size:.62rem;color:#ead7dd;text-transform:uppercase}
+.hint{text-align:center;color:#928c98;font-size:.76rem}
+.panel{background:#3a1d2dcc;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,6vw,34px);box-shadow:0 25px 80px #0003;backdrop-filter:blur(12px)}
+.panel h2{font-size:2.35rem;text-align:center;margin:7px 0 8px}
+.panel p{color:#f0d9e1;line-height:1.75;text-align:center;font-size:.9rem}
+.step{color:#c99aa7;font-size:.68rem;text-transform:uppercase;letter-spacing:.2em;text-align:center}
+label{display:block;font-size:.78rem;color:#f5dce5;margin:22px 0 8px}
+input{width:100%;border:1px solid #986477;background:#11121a;color:#fff;padding:15px 16px;border-radius:10px;font:inherit;font-size:1rem;letter-spacing:.12em;outline:none}
+input:focus{border-color:#ffc1d1;box-shadow:0 0 0 3px #ffc1d11e}
+button{border:0;cursor:pointer;font:inherit}
+.primary{width:100%;margin-top:12px;border-radius:10px;padding:14px;background:linear-gradient(100deg,#f2a9bd,#dc7898);color:#1d131a;font-weight:600;transition:filter .2s,transform .2s}
+.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.message{min-height:26px;text-align:center!important;font-size:.82rem!important;color:#e4b7c2!important;margin:14px 0 0!important}
+.back{display:block;margin:18px auto 0;background:none;color:#aaa0ad;font-size:.78rem;padding:8px}
+.letter-paper{background:var(--paper);color:var(--ink);padding:clamp(25px,7vw,46px) clamp(22px,7vw,42px);border-radius:3px;box-shadow:0 25px 80px #0006;position:relative}
+.letter-paper:before{content:"";position:absolute;inset:9px;border:1px solid #d7a9b4;pointer-events:none}
+.letter-paper .eyebrow{color:#a65f78}
+.letter-paper h2{font-size:clamp(2.4rem,8vw,3.5rem);line-height:1;margin:18px 0 22px;text-align:left}
+.letter-paper p{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.22rem;line-height:1.75;margin:0 0 17px}
+.signature{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.6rem;font-style:italic;text-align:right;margin-top:28px;color:#a34e70}
+.end-note{text-align:center;color:#e8cbd5;line-height:1.8;font-size:.82rem;margin:24px auto 0;max-width:350px}
+footer{font-size:.68rem;color:#b98b9d;text-align:center;margin-top:28px;letter-spacing:.04em}
+.heart{position:fixed;bottom:-25px;color:#e99caf66;animation:floatUp 8s linear infinite;pointer-events:none;z-index:0}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:420px){main{padding:22px 14px}.envelope{height:170px}.panel{border-radius:14px}.letter-paper p{font-size:1.15rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.music-player{display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 16px;border:1px solid rgba(242,232,220,.16);border-radius:14px;background:#3a1d2dcc;backdrop-filter:blur(12px)}
+.music-icon{width:42px;height:42px;flex:0 0 42px;border-radius:50%;display:grid;place-items:center;background:#e99caf;color:#21151b;font-size:1.35rem}
+.music-info{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
+.music-info strong{font-size:.84rem;font-weight:500;color:#f5edf0}
+.music-info span{font-size:.7rem;color:#e7c8d2}
+.music-toggle{width:40px;height:40px;border-radius:50%;background:#e99caf;color:#21151b;font-weight:700;font-size:1rem;flex:0 0 40px}
+.music-toggle:focus-visible{outline:2px solid #fff3f2;outline-offset:3px}
+#letterMusic{display:block;width:100%;height:38px;margin:0 0 16px;accent-color:#e99caf}
+
+.memory-card{margin:28px auto 25px;max-width:420px;padding:12px 12px 18px;background:#fffaf2;box-shadow:0 10px 28px #3b303322;transform:rotate(-1deg);animation:memoryReveal .9s ease both;border:1px solid #e7d9cb}
+.memory-photo{display:block;width:100%;height:auto;max-height:360px;object-fit:cover;border:1px solid #d8c7b7}
+.memory-caption{margin:13px 4px 0!important;text-align:center!important;font-family:"Cormorant Garamond",Georgia,serif!important;font-size:1.12rem!important;line-height:1.5!important;font-style:italic;color:#795765!important}
+.memory-label{margin:0 0 8px!important;text-align:center!important;font:600 .58rem "DM Sans",sans-serif!important;letter-spacing:.18em;text-transform:uppercase;color:#9a7a7d!important}
+@keyframes memoryReveal{from{opacity:0;transform:translateY(14px) rotate(1deg)}to{opacity:1;transform:translateY(0) rotate(-1deg)}}
+@media(max-width:420px){.memory-card{margin:22px auto;padding:9px 9px 14px}.memory-photo{max-height:none}}
+
+/* Sweet sky-blue & white theme */
+:root{
+  --bg:#eaf6ff;
+  --panel:#ffffffd9;
+  --paper:#ffffff;
+  --ink:#29465f;
+  --rose:#8fc9f2;
+  --muted:#587b98;
+  --line:rgba(91,157,204,.22);
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 10%,rgba(255,255,255,.98) 0,transparent 38%),
+    radial-gradient(ellipse at 88% 78%,rgba(174,220,250,.72) 0,transparent 42%),
+    linear-gradient(135deg,#eaf7ff 0%,#d9efff 48%,#f8fcff 100%);
+  color:#31536f;
+}
+body:before{opacity:.055}
+.eyebrow{color:#579acb}
+h1 em{color:#6bb5e8}
+.subtitle{color:#557895}
+.envelope{
+  border:1px solid #a9d5f2;
+  background:linear-gradient(145deg,#ffffff,#cfeaff 75%);
+  box-shadow:0 24px 65px rgba(74,133,177,.2);
+}
+.envelope:hover{box-shadow:0 30px 70px rgba(74,133,177,.28)}
+.envelope:before{
+  background:
+    linear-gradient(32deg,transparent 49.5%,#8fc5e955 50%,transparent 50.7%),
+    linear-gradient(-32deg,transparent 49.5%,#8fc5e955 50%,transparent 50.7%);
+}
+.flap{
+  background:linear-gradient(140deg,#b8e1fb,#82c3ed);
+  border-bottom:1px solid #ffffffaa;
+}
+.seal{
+  background:linear-gradient(145deg,#79bce9,#a9d9f7);
+  color:#ffffff;
+  box-shadow:0 4px 14px rgba(67,137,187,.25);
+}
+.env-label{color:#477da4}
+.hint{color:#6d91aa}
+.panel{
+  background:rgba(255,255,255,.82);
+  border:1px solid rgba(118,180,219,.32);
+  box-shadow:0 25px 80px rgba(82,139,180,.16);
+  backdrop-filter:blur(14px);
+}
+.panel h2{color:#315c7c}
+.panel p{color:#587b98}
+.step{color:#6ca9d2}
+label{color:#466d8b}
+input{
+  border:1px solid #b5d9f1;
+  background:#f7fcff;
+  color:#294b67;
+}
+input:focus{
+  border-color:#72b8e8;
+  box-shadow:0 0 0 3px rgba(114,184,232,.18);
+}
+.primary{
+  background:linear-gradient(100deg,#a9dcfa,#78bce9);
+  color:#173e5c;
+  box-shadow:0 7px 18px rgba(89,160,211,.2);
+}
+.message{color:#528bb5!important}
+.back{color:#6b91ad}
+.letter-paper{
+  background:linear-gradient(160deg,#ffffff 0%,#fbfeff 100%);
+  color:#34536d;
+  box-shadow:0 25px 80px rgba(63,112,151,.2);
+}
+.letter-paper:before{border:1px solid #c3e2f6}
+.letter-paper .eyebrow{color:#6baed8}
+.signature{color:#559bc9}
+.end-note{color:#6387a2}
+footer{color:#7199b5}
+.heart{color:rgba(105,177,224,.48)}
+.music-player{
+  border:1px solid rgba(111,174,215,.28);
+  background:rgba(255,255,255,.82);
+  box-shadow:0 10px 28px rgba(75,133,173,.1);
+}
+.music-icon,.music-toggle{
+  background:linear-gradient(145deg,#a9dcfa,#78bce9);
+  color:#194664;
+}
+.music-info strong{color:#345d7a}
+.music-info span{color:#7197b2}
+#letterMusic{accent-color:#6eb5e5}
+.memory-card{
+  background:#fafdff;
+  box-shadow:0 10px 28px rgba(67,119,158,.16);
+  border:1px solid #c8e4f7;
+}
+.memory-photo{border:1px solid #d3e9f8}
+.memory-caption{color:#587f9d!important}
+.memory-label{color:#6e9fbe!important}
+@media(prefers-reduced-motion:no-preference){
+  .envelope{animation:softFloat 4.5s ease-in-out infinite}
+  @keyframes softFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+}
+
+
+/* Sweet pastel pink & baby-blue theme */
+:root{
+  --bg:#edf5ff;
+  --panel:#fffaff;
+  --paper:#fffdfd;
+  --ink:#43536f;
+  --rose:#f2a9c4;
+  --muted:#7185a5;
+  --line:rgba(139,173,218,.25);
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 12%,rgba(255,220,235,.9) 0,transparent 38%),
+    radial-gradient(ellipse at 88% 18%,rgba(190,222,255,.95) 0,transparent 40%),
+    radial-gradient(ellipse at 50% 100%,rgba(255,235,244,.8) 0,transparent 42%),
+    linear-gradient(135deg,#fcebf3 0%,#e7f3ff 52%,#f8fbff 100%);
+  color:#52627d;
+}
+.eyebrow{color:#c879a0}
+h1 em{color:#75aee2}
+.subtitle{color:#6b7f9c}
+.envelope{
+  border:1px solid #e7c4d8;
+  background:linear-gradient(145deg,#fffaff 0%,#e8f4ff 100%);
+  box-shadow:0 24px 65px rgba(125,147,190,.2);
+}
+.envelope:before{
+  background:
+    linear-gradient(32deg,transparent 49.5%,#d9b8d955 50%,transparent 50.7%),
+    linear-gradient(-32deg,transparent 49.5%,#a8c9e955 50%,transparent 50.7%);
+}
+.flap{
+  background:linear-gradient(140deg,#f6c6dc,#a8d3f5);
+  border-bottom:1px solid #ffffffbb;
+}
+.seal{
+  background:linear-gradient(145deg,#f3a9c5,#f8c9dc);
+  color:#fff;
+  box-shadow:0 4px 14px rgba(194,116,157,.25);
+}
+.env-label{color:#7185a5}
+.hint{color:#8495ad}
+.panel{
+  background:rgba(255,252,255,.86);
+  border:1px solid rgba(203,166,207,.32);
+  box-shadow:0 25px 80px rgba(118,145,187,.16);
+  backdrop-filter:blur(14px);
+}
+.panel h2{color:#526b91}
+.panel p{color:#71819b}
+.step{color:#bd82a7}
+label{color:#657b9b}
+input{
+  border:1px solid #e4bfd7;
+  background:linear-gradient(100deg,#fff9fc,#f5faff);
+  color:#43536f;
+}
+input:focus{
+  border-color:#a9cdef;
+  box-shadow:0 0 0 3px rgba(169,205,239,.2);
+}
+.primary{
+  background:linear-gradient(100deg,#f4b4cf,#a8d2f4);
+  color:#465875;
+  box-shadow:0 7px 18px rgba(143,164,204,.2);
+}
+.message{color:#b56e99!important}
+.back{color:#8393ad}
+.letter-paper{
+  background:linear-gradient(145deg,#fffefe 0%,#fffaff 55%,#f8fcff 100%);
+  color:#465873;
+  box-shadow:0 25px 80px rgba(95,125,166,.2);
+}
+.letter-paper:before{border:1px solid #e7c8dc}
+.letter-paper .eyebrow{color:#bf7da2}
+.signature{color:#bd79a0}
+.end-note{color:#7488a6}
+footer{color:#899bb5}
+.heart{color:rgba(225,145,185,.5)}
+.music-player{
+  border:1px solid rgba(181,174,216,.3);
+  background:rgba(255,252,255,.88);
+  box-shadow:0 10px 28px rgba(100,130,170,.12);
+}
+.music-icon,.music-toggle{
+  background:linear-gradient(145deg,#f5b5d0,#a8d2f4);
+  color:#425775;
+}
+.music-info strong{color:#526b89}
+.music-info span{color:#8494ad}
+#letterMusic{accent-color:#d98db5}
+.memory-card{
+  background:#fffafd;
+  box-shadow:0 10px 28px rgba(104,128,166,.16);
+  border:1px solid #ead0e1;
+}
+.memory-photo{border:1px solid #d7e6f5}
+.memory-caption{color:#8c6d91!important}
+.memory-label{color:#a17caa!important}
+@media(prefers-reduced-motion:no-preference){
+  .envelope{animation:softFloat 4.5s ease-in-out infinite}
+  @keyframes softFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+}
+
+
+/* Cute stationery decorations: envelope, teddy bear and flowers */
+.envelope-wrap{position:relative;isolation:isolate;padding:16px 0 12px}
+.sticker{
+  position:absolute;
+  z-index:4;
+  display:grid;
+  place-items:center;
+  user-select:none;
+  filter:drop-shadow(0 7px 7px rgba(113,127,170,.17));
+  pointer-events:none;
+}
+.home-bear{width:clamp(78px,22vw,132px);right:1%;bottom:-8px;transform:rotate(8deg);animation:stickerBob 4s ease-in-out infinite}
+.home-flowers{width:clamp(66px,18vw,108px);left:-4px;top:-18px;transform:rotate(-12deg)}
+.home-heart{font-size:1.7rem;right:4%;top:0;animation:heartPulse 2.6s ease-in-out infinite}
+.gate-decor{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 auto 12px;font-size:1.65rem}
+.gate-decor span:nth-child(1){transform:rotate(-9deg)}
+.gate-decor span:nth-child(2){transform:rotate(8deg)}
+.gate-decor span:nth-child(3){color:#e99abb;font-size:1.8rem}
+#letter{position:relative;padding-top:22px}
+.letter-decor{position:relative;height:0;z-index:3;pointer-events:none}
+.letter-bear{width:clamp(72px,18vw,112px);left:-55px;top:16px;transform:rotate(-10deg)}
+.letter-bouquet{width:clamp(66px,17vw,104px);right:-55px;top:8px;transform:rotate(10deg)}
+.letter-tulips{width:clamp(58px,15vw,92px);right:-55px;bottom:-420px;transform:rotate(8deg)}
+.letter-heart{font-size:1.8rem;left:4px;bottom:-260px;animation:heartPulse 2.6s ease-in-out infinite}
+.paper-tape{
+  position:absolute;
+  z-index:2;
+  top:-12px;
+  left:50%;
+  transform:translateX(-50%) rotate(-2deg);
+  width:112px;
+  padding:7px 0;
+  text-align:center;
+  color:#b86f9b;
+  font-family:Georgia,serif;
+  font-size:1.25rem;
+  background:repeating-linear-gradient(135deg,#f9d4e4 0 8px,#fce7f0 8px 16px);
+  border:1px solid rgba(218,161,194,.5);
+  box-shadow:0 4px 10px rgba(130,120,160,.12);
+}
+.letter-paper{overflow:visible}
+@keyframes stickerBob{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes heartPulse{0%,100%{scale:1;opacity:.85}50%{scale:1.13;opacity:1}}
+@media(max-width:600px){
+  .home-bear{right:-2%;bottom:-8px}
+  .home-flowers{left:-4%;top:-22px}
+  .letter-bear{left:-35px;top:8px}
+  .letter-bouquet{right:-30px;top:0}
+  .letter-tulips{right:-30px;bottom:-390px}
+  .letter-heart{left:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-bear,.home-heart,.letter-heart{animation:none!important}
+}
+
+</style>
+</head>
+<body>
+<main>
+  <section id="home" class="screen">
+    <div class="eyebrow">a birthday letter, made with love</div>
+    <h1>Happy Birthday,<br><em>my love.</em></h1>
+    <p class="subtitle">Untuk Syahrul, seseorang yang selalu punya tempat spesial di hati Siska.<br>Ada surat kecil yang ingin aku berikan di hari istimewamu.</p>
+    <div class="envelope-wrap">
+      <img class="sticker home-bear" src="./teddy-bear.svg" alt="" aria-hidden="true">
+      <img class="sticker home-flowers" src="./flower-bouquet.svg" alt="" aria-hidden="true">
+      <span class="sticker home-heart" aria-hidden="true">💗</span>
+      <button class="envelope" id="openEnvelope" aria-label="Buka amplop surat">
+        <span class="flap"></span><span class="seal">♡</span><span class="env-label">for syahrul, with love</span>
+      </button>
+    </div>
+    <div class="hint">a little surprise from siska · tap the envelope</div>
+    <footer>made with love, just for your special day ♡</footer>
+  </section>
+
+  <section id="gate" class="screen hidden">
+    <div class="panel">
+      <div class="gate-decor" aria-hidden="true"><span>🧸</span><span>🌷</span><span>♡</span></div>
+      <div class="step" id="stepLabel">a date only we know · ♡</div>
+      <h2 id="gateTitle">A date that means something to us</h2>
+      <p id="gatePrompt">Masukkan tanggal kita balikan untuk membuka surat ini.</p>
+      <form id="passwordForm">
+        <label for="passwordInput">Tanggal spesial kita</label>
+        <input id="passwordInput" name="password" inputmode="numeric" autocomplete="off" placeholder="DD-MM-YYYY" maxlength="10" required>
+        <button class="primary" id="submitBtn" type="submit">Buka surat</button>
+        <p id="feedback" class="message" aria-live="polite"></p>
+      </form>
+      <button class="back" id="backHome" type="button">← Kembali ke amplop</button>
+    </div>
+    <footer>some dates are worth keeping close to our hearts ♡</footer>
+  </section>
+
+  <section id="letter" class="screen hidden">
+    <div class="music-player" id="musicPlayer">
+      <div class="music-icon">♫</div>
+      <div class="music-info">
+        <strong>For you, with sincerity</strong>
+        <span>cover by me · a little song for you</span>
+      </div>
+      <button type="button" id="musicToggle" class="music-toggle" aria-label="Jeda musik">Ⅱ</button>
+    </div>
+    <audio id="letterMusic" controls preload="auto" loop playsinline>
+      <source src="./musik-cover.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung pemutar audio.
+    </audio>
+    <div class="letter-decor" aria-hidden="true">
+      <img class="sticker letter-bear" src="./teddy-bear.svg" alt="">
+      <img class="sticker letter-bouquet" src="./flower-bouquet.svg" alt="">
+      <img class="sticker letter-tulips" src="./flower-bouquet.svg" alt="">
+      <span class="sticker letter-heart">💗</span>
+    </div>
+    <article class="letter-paper">
+      <div class="paper-tape" aria-hidden="true">♡</div>
+      <div class="eyebrow">a birthday letter from siska</div>
+      <h2>To my favorite person, Syahrul ♡</h2>
+      <p>Happy birthday, sayangkuuu! 🤍</p>
+      <p>Selamat ulang tahun sayangku,moga sehat" selalu di panjangkan umurnya,di limpahkan rezeky nya,semoga selalu kuat dalam hal apa pun Klo ada Maslaah cerita sama aku jngan di pendam,sayang makasih udah ada,aku tau selamaa setahun ini hubungan kita ga mudah bnyak hal yg bikin kita jauh,ga mudah buat kita sampe ke titik ini,harapan ku cuma satu jangan pernah berubah🫠dan moga kmu selalu sabar sama sifat aku yg kadang maybe bikin kamu kesel/marah😭yakin deh sayang aku kek gitu cuma sama kamu🤧btw semangat ya kerja nya sayang🫶🏻</p>
+      <p>Selamat bertambah usia, cintaku. Semoga tahun ini membawa lebih banyak kebahagiaan, ketenangan, kesempatan baik, dan alasan untuk tersenyum. I love you, more than these words can explain. ♡</p>
+      <div class="signature">with all my love,<br>Siska ♡</div>
+    </article>
+   <p class="end-note">Semoga surat kecil ini bisa bikin hari ulang tahunmu terasa sedikit lebih istimewa. Sekali lagi, happy birthday, Sayang. Always yours, Siska. ♡</p>
+    <button class="back" id="closeLetter" type="button">Kembali ke halaman awal</button>
+  </section>
+</main>
+<script>
+const home = document.getElementById('home');
+const gate = document.getElementById('gate');
+const letter = document.getElementById('letter');
+const form = document.getElementById('passwordForm');
+const input = document.getElementById('passwordInput');
+const feedback = document.getElementById('feedback');
+const letterMusic = document.getElementById('letterMusic');
+const musicToggle = document.getElementById('musicToggle');
+function show(which) { [home, gate, letter].forEach(el => el.classList.add('hidden')); which.classList.remove('hidden'); window.scrollTo({top:0,behavior:'smooth'}); }
+// Coba putar otomatis setelah pengguna menekan tombol untuk membuka surat.
+// Jika browser memblokir autoplay, pemutar audio bawaan di bawah tetap bisa dipakai manual.
+letterMusic.volume = 0.8;
+async function startLetterMusic() {
+  try {
+    letterMusic.load();
+    await letterMusic.play();
+  } catch (error) {
+    musicToggle.textContent = '▶';
+    musicToggle.setAttribute('aria-label', 'Putar musik');
+  }
+}
+musicToggle.addEventListener('click', async () => {
+  if (letterMusic.paused) {
+    try {
+      await letterMusic.play();
+    } catch (error) {
+      musicToggle.textContent = '▶';
+      musicToggle.setAttribute('aria-label', 'Putar musik melalui kontrol audio');
+    }
+  } else {
+    letterMusic.pause();
+  }
+});
+letterMusic.addEventListener('play', () => {
+  musicToggle.textContent = 'Ⅱ';
+  musicToggle.setAttribute('aria-label', 'Jeda musik');
+});
+letterMusic.addEventListener('pause', () => {
+  musicToggle.textContent = '▶';
+  musicToggle.setAttribute('aria-label', 'Putar musik');
+});
+letterMusic.addEventListener('error', () => {
+  const musicInfo = document.querySelector('.music-info span');
+  if (musicInfo) musicInfo.textContent = 'File musik tidak dapat dimuat. Pastikan musik-cover.mp3 ikut diunggah.';
+});
+document.getElementById('openEnvelope').addEventListener('click',()=>{input.value='';feedback.textContent='';show(gate);input.focus();});
+document.getElementById('backHome').addEventListener('click',()=>show(home));
+document.getElementById('closeLetter').addEventListener('click',()=>{letterMusic.pause();letterMusic.currentTime=0;show(home);});
+input.addEventListener('input',()=>{let v=input.value.replace(/\D/g,'').slice(0,8);if(v.length>4)v=v.slice(0,2)+'-'+v.slice(2,4)+'-'+v.slice(4);else if(v.length>2)v=v.slice(0,2)+'-'+v.slice(2);input.value=v;});
+// Satu password tanggal balikan: 16 Oktober 2026 (format angka DDMMYYYY).
+// Karena website ini statis tanpa backend, pemeriksaan dilakukan di browser.
+const correctPassword = '16102026';
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const password = input.value.replace(/\D/g, '');
+
+  if (password.length !== 8) {
+    feedback.textContent = 'Masukkan tanggal lengkap dengan format DD-MM-YYYY, ya.';
+    return;
+  }
+
+  if (password === correctPassword) {
+    feedback.textContent = '';
+    show(letter);
+    startLetterMusic();
+  } else {
+    feedback.textContent = 'Belum tepat, sayang. Coba ingat tanggal spesial kita, ya. ♡';
+    input.select();
+  }
+});
+for(let i=0;i<8;i++){
+  const heart=document.createElement('span');
+  heart.className='heart';heart.textContent=Math.random()>.5?'♡':'·';
+  heart.style.left=(Math.random()*100)+'%';
+  heart.style.animationDelay=(Math.random()*8)+'s';
+  heart.style.animationDuration=(7+Math.random()*7)+'s';
+  heart.style.fontSize=(12+Math.random()*16)+'px';
+  document.body.appendChild(heart);
+}
+</script>
+</body>
+</html>
